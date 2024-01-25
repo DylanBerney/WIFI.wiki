@@ -18,7 +18,7 @@ Examen théorique (40%)
 
 ### Config Microtik
 
-![Config](Config.pdf)
+![Config](assets/Config.pdf)
 ## Implémentation :
 ### DHCP
 Ajouter et configurer le rôle DHCP dans le gestionnaire de serveur à partir du client Windows. Créer par la suite une étendue dans le DHCP avec les configurations suivante :
