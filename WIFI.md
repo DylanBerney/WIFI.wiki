@@ -1,11 +1,10 @@
 # Introduction :
 ## Contenu
 
-![](assets/Contenu.png)
 
 ## Infrastructure :
 
-![[Pasted image 20240124105002.png]]
+
 ## Evaluation :
 POC des labos (20%)
 POC du Projet Wifi (40%)
@@ -16,11 +15,8 @@ Examen théorique (40%)
 
 ### Directive Premier LABO :
 
-![[E-WIFI-01-Wifi-PSK.pdf]]
-
 ### Config Microtik
 
-![[Config_Mikrotik-Physique.pdf]]
 ## Implémentation :
 ### DHCP
 Ajouter et configurer le rôle DHCP dans le gestionnaire de serveur à partir du client Windows. Créer par la suite une étendue dans le DHCP avec les configurations suivante :
