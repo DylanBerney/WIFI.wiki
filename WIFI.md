@@ -1,10 +1,10 @@
 # Introduction :
 ## Contenu
 
-![](Contenu%201.png)
+![](Pasted%20image%2020240125084855.png)
 ## Infrastructure :
 
-![](Schéma%201.png)
+
 ## Evaluation :
 POC des labos (20%)
 POC du Projet Wifi (40%)
