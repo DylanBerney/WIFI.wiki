@@ -5,7 +5,7 @@
 
 ## Infrastructure :
 
-
+![](Schéma.png)
 ## Evaluation :
 POC des labos (20%)
 POC du Projet Wifi (40%)
