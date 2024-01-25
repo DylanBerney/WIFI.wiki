@@ -1,7 +1,7 @@
 # Introduction :
 ## Contenu
 
-![](Pasted%20image%2020240125084855.png)
+
 ## Infrastructure :
 
 
