@@ -5,7 +5,7 @@
 
 ## Infrastructure :
 
-![Schéma](assets/Schéma.png)
+![Schema](assets/Schema.png)
 ## Evaluation :
 POC des labos (20%)
 POC du Projet Wifi (40%)
@@ -18,7 +18,7 @@ Examen théorique (40%)
 
 ### Config Microtik
 
-![Schéma](assets/Schéma.png)![Config](assets/Config_Mikrotik-Physique.pdf)
+![Schéma](Schema.png)![Config](assets/Config_Mikrotik-Physique.pdf)
 ## Implémentation :
 ### DHCP
 Ajouter et configurer le rôle DHCP dans le gestionnaire de serveur à partir du client Windows. Créer par la suite une étendue dans le DHCP avec les configurations suivante :
